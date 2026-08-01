@@ -1,0 +1,213 @@
+{
+  "main": {
+    "id": "6a325c86797c68b4",
+    "type": "split",
+    "children": [
+      {
+        "id": "ed4a8fdc21875e6c",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "ad4934b670c93881",
+            "type": "leaf",
+            "state": {
+              "type": "graph",
+              "state": {},
+              "icon": "lucide-git-fork",
+              "title": "Graph view"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "f74d708ad74dbd85",
+    "type": "split",
+    "children": [
+      {
+        "id": "96e21210f9197d47",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "6b3436b361433290",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "d0a93804ac0aebcb",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "a2709878f26ba3a6",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "af66ea51bbb1c9c3",
+    "type": "split",
+    "children": [
+      {
+        "id": "ce155e5f9046fc2b",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "a7d0f76efa0b8e6d",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks"
+            }
+          },
+          {
+            "id": "b187d53fef34e66e",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links"
+            }
+          },
+          {
+            "id": "ae509ae417705774",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "15ca1cc137773f4d",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "0715bd03c87f876a",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false
+    }
+  },
+  "active": "ad4934b670c93881",
+  "lastOpenFiles": [
+    "README.md",
+    "17 - Master Tooling & Website Integration Registry.md",
+    "06 - Practical Agent Builds.md",
+    "assets/skool_bot_multica_and_cron_verification_logs.png",
+    "assets/agentmail_api_key_and_coding_agent_prompt.png",
+    "assets/agentmail_portal_y_combinator.png",
+    "assets/agentmail_first_email_received_verification.png",
+    "assets/skool_community_manager_architecture.png",
+    "assets/video_editing_equals_2_skills.png",
+    "assets/content_octopus_1_video_to_30_assets_breakdown.png",
+    "assets/content_octopus_high_level_diagram.png",
+    "assets/pixel_carousel_cover_claude_fable.png",
+    "assets/pixel_carousel_how_this_one_is_different_frames_and_transcript.png",
+    "05 - Connectors, Tools & Autopilot Skills.md",
+    "16 - Complete Messaging Channels Setup Guide (Telegram, Topics, iMessage, Discord, Slack).md",
+    "04 - Identity, Memory & Multi-Agent Teams.md",
+    "03 - Channels & Messaging Integrations.md",
+    "10 - Alignment Framework - The 5 Pillars of Hermes.md",
+    "11 - Infrastructure & Deployment Paths.md",
+    "12 - Pre Requisites & Brain Selection.md",
+    "13 - Subscriptions vs Usage Tokens.md",
+    "14 - The Buddy System (Hermes + Codex).md",
+    "15 - Extra Topics & Specialized Reference.md",
+    "07 - Jarvis Command Center & Business Model.md",
+    "08 - Master Prompt & Workflow Cheat Sheet.md",
+    "09 - Hermes Capabilities & Slash Command Reference.md",
+    "assets",
+    "00 - Hermes Agent Course Hub.md",
+    "01 - Foundations & Architecture.md",
+    "02 - Setup & Infrastructure.md",
+    "Welcome.md"
+  ]
+}
